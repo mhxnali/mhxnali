@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Usman Shafiq 👋
 
-<!--
-**mhxnali/mhxnali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior SEO Specialist & Web Developer** based in Pakistan, working with [Dee Designers](https://github.com/Dee-Designers).
 
-Here are some ideas to get you started:
+I build high-performance websites and e-commerce stores, and help them rank with technical and on-page SEO.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- 🔍 **Technical SEO & On-Page SEO** — audits, site structure, speed and search visibility
+- 🛒 **E-commerce development** — Shopify and WooCommerce stores built to convert
+- 🌐 **Web development** — WordPress, Laravel (PHP), React and Next.js
+- ⚡ **Performance** — fast, clean, SEO-friendly websites
+
+## Tech stack
+
+`WordPress` · `Shopify` · `Laravel` · `PHP` · `JavaScript` · `TypeScript` · `React` · `Next.js` · `HTML` · `CSS`
+
+## Connect with me
+
+- 🌍 Website: [usmansq.com](https://usmansq.com)
+- 📧 Email: ushafiq4@gmail.com
+- 📘 Facebook: [facebook.com/osmansq](https://www.facebook.com/osmansq)
